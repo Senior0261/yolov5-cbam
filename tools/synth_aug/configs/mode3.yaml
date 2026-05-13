@@ -1,0 +1,21 @@
+mode: mode3
+dataset_root: datasets/hos_lab_set
+bacteria_bank_root: datasets/synth_aug/bacteria_bank
+bg_bank_root: datasets/synth_aug/bg_bank
+base_images_dir: datasets/hos_lab_set/images/train
+patch_size: 256
+image_size: 1024
+min_instances: 5
+max_instances: 12
+min_classes: 2
+max_classes: 5
+scale_range: [0.8, 1.2]
+rotate_range: [0.0, 360.0]
+brightness_jitter: 0.15
+contrast_jitter: 0.15
+enable_flip: true
+max_iou: 0.0
+protected_max_iou: 0.0
+position_trials: 30
+noise_sigma: 2.0
+blur_prob: 0.5

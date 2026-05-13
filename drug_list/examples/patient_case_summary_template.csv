@@ -1,0 +1,2 @@
+case_key,case_id,diagnosis_dir,num_images,num_detections,expected_targets,untrained_context,ranked_predictions,top1_pred,top2_pred
+demo_case_001,demo_001,omitted,3,12,,,"kpn:8|aba:4",kpn,aba

@@ -1,0 +1,9 @@
+{
+  "resistance_profile": ["susceptible", "ESBL_positive", "AmpC", "CRE", "CRAB", "MRSA", "MSSA", "VRE", "unspecified"],
+  "infection_type": ["CAP", "HAP", "VAP", "aspiration", "unspecified"],
+  "severity": ["severe", "non-severe", "unspecified"],
+  "patient_population": ["adult", "pediatric", "elderly", "pregnant", "immunocompromised", "unspecified"],
+  "aware_category": ["Access", "Watch", "Reserve"],
+  "route": ["IV", "PO", "IM", "IV/PO"],
+  "evidence_level": ["A-I", "A-II", "B-I", "B-II", "B-III", "C-I", "C-II", "C-III"]
+}

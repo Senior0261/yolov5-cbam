@@ -1,0 +1,4 @@
+train: data/finetune_v1/train.txt
+val: data/finetune_v1/val.txt
+nc: 9
+names: [eae, aju, kpn, aba, ecoil, sau, pao, sal, ste]

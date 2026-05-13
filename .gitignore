@@ -1,0 +1,42 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+.DS_Store
+.env
+.venv/
+venv/
+.idea/
+.vscode/
+outputs/
+runs/
+checkpoints/
+*.pt
+*.pth
+data/
+.ipynb_checkpoints/
+
+# Keep public training configuration templates, but not private image/label data.
+!data/
+!data/finetune_v1/
+!data/finetune_v1/data.yaml
+!data/finetune_v1/hyp.finetune.yaml
+
+# Public drug-list artifacts intentionally kept for the open-source backup.
+!drug_list/data/
+!drug_list/data/entries_reviewed.jsonl
+!drug_list/data/entries_validated.jsonl
+!drug_list/data/entries_validated_v1.1.jsonl
+!drug_list/data/kb.sqlite
+!drug_list/outputs/
+!drug_list/outputs/detection_drug_candidates_plan_d_v1/
+!drug_list/outputs/detection_drug_candidates_plan_d_v1/case_drug_candidates.csv
+!drug_list/outputs/detection_drug_candidates_plan_d_v1/case_drug_candidates.json
+!drug_list/outputs/detection_drug_candidates_plan_d_v1/case_drug_candidates.md
+
+# Never publish raw patient AST tables or local generated caches.
+drug_list/PDF/merged_ast.xlsx
+drug_list/reports/ast_data_review_queue.csv
+drug_list/.venv/
+drug_list/**/__pycache__/
