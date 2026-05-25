@@ -10,5 +10,5 @@ scikit-learn>=1.0
 
 # Optional vector/embedding backend used by scripts/stage4_ingest.py.
 # scripts/stage4_vector.py provides the lightweight TF-IDF path.
-chromadb>=0.4
+chromadb>=1.5.9
 sentence-transformers>=2.2
