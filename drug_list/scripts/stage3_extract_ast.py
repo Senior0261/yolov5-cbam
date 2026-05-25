@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Stage 3 v1.2: Extract and aggregate real-world AST data from merged_ast.xlsx."""
+"""Stage 3 v1.2: Extract and aggregate a private AST source table."""
 import json
 import re
 import csv
@@ -189,8 +189,8 @@ def score_sir(dist):
 # Main extraction
 # =============================================================================
 def main():
-    print("Loading merged_ast.xlsx...")
-    df = pd.read_excel("PDF/merged_ast.xlsx", sheet_name="merged")
+    print("Loading private AST source table...")
+    df = pd.read_excel("PDF/private_ast_source.xlsx", sheet_name="merged")
     print(f"  Raw rows: {len(df)}")
 
     # Drop sir column (all NaN)
@@ -377,9 +377,9 @@ def main():
             "manual": "local_ast",
             "manual_year": None,
             "sub_doc": None,
-            "source_type": "real_world_AST",
+            "source_type": "private_ast",
             "source_location": {
-                "file": "merged_ast.xlsx",
+                "file": "private_ast_source.xlsx",
                 "rows": g["row_nums"]
             },
             "pathogen": {
@@ -463,7 +463,7 @@ def main():
     # =============================================================================
     # Write review queue CSV
     # =============================================================================
-    with open("reports/ast_data_review_queue.csv", "w", newline="", encoding="utf-8") as f:
+    with open("reports/private_ast_review_queue.csv", "w", newline="", encoding="utf-8") as f:
         writer = csv.writer(f)
         writer.writerow(["row_num", "patient_id", "bacteria", "antibiotic", "specimen_type",
                          "sensitivity_raw", "sir_distribution", "reason"])
@@ -474,7 +474,7 @@ def main():
                 json.dumps(r["sir_distribution"], ensure_ascii=False),
                 r["reason"]
             ])
-    print(f"Wrote reports/ast_data_review_queue.csv ({len(review_queue_rows)} rows)")
+    print(f"Wrote reports/private_ast_review_queue.csv ({len(review_queue_rows)} rows)")
 
     # =============================================================================
     # Write drug map JSON
@@ -500,7 +500,7 @@ def main():
         "output_files": [
             "data/entries_reviewed.jsonl",
             "reports/cn_to_inn_unmapped.csv",
-            "reports/ast_data_review_queue.csv",
+            "reports/private_ast_review_queue.csv",
             "scripts/cn_to_inn_map.json"
         ]
     }

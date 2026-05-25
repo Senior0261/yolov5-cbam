@@ -35,8 +35,8 @@ data/
 !drug_list/outputs/detection_drug_candidates_plan_d_v1/case_drug_candidates.json
 !drug_list/outputs/detection_drug_candidates_plan_d_v1/case_drug_candidates.md
 
-# Never publish raw patient AST tables or local generated caches.
-drug_list/PDF/merged_ast.xlsx
-drug_list/reports/ast_data_review_queue.csv
+# Never publish private AST source tables or local generated caches.
+drug_list/PDF/*.xlsx
+drug_list/reports/*review_queue*.csv
 drug_list/.venv/
 drug_list/**/__pycache__/

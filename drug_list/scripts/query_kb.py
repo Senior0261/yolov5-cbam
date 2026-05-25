@@ -396,10 +396,10 @@ def main():
     )
     print_results(level, g_entries, a_entries, g_drugs, "S. aureus | LRT | HAP | MRSA")
     
-    # Demo 5: K. pneumoniae + sputum (AST-only exact match)
+    # Demo 5: K. pneumoniae + lower respiratory tract
     print("\n")
-    print("DEMO 5: 肺炎克雷伯菌 (K. pneumoniae) + 痰 (sputum)")
-    print("        v1.1: 0 direct hits | v1.2: 22 AST hits")
+    print("DEMO 5: 肺炎克雷伯菌 (K. pneumoniae) + lower respiratory tract")
+    print("        Public KB: guideline-only query")
     print("\n")
     level, g_entries, a_entries, g_drugs = query_kb(
         pathogen_input="Klebsiella pneumoniae",
@@ -407,10 +407,10 @@ def main():
     )
     print_results(level, g_entries, a_entries, g_drugs, "K. pneumoniae | sputum")
     
-    # Demo 6: E. aerogenes + sputum (AST-only exact match)
+    # Demo 6: E. aerogenes + lower respiratory tract
     print("\n")
-    print("DEMO 6: 产气肠杆菌 (Enterobacter aerogenes) + 痰 (sputum)")
-    print("        v1.1: 0 direct hits | v1.2: 16 AST hits")
+    print("DEMO 6: 产气肠杆菌 (Enterobacter aerogenes) + lower respiratory tract")
+    print("        Public KB: guideline-only query")
     print("\n")
     level, g_entries, a_entries, g_drugs = query_kb(
         pathogen_input="Enterobacter aerogenes",
